@@ -1,4 +1,3 @@
-using System.Drawing;
 using System.Runtime.InteropServices;
 
 namespace CodexUsageWidget.Infrastructure.Windows;
@@ -50,7 +49,7 @@ public static class TaskbarWindowInterop
 
         var insertAfter = IntPtr.Zero;
         var flags = SwpNoActivate | SwpNoOwnerZOrder | SwpNoZOrder;
-        var hit = WindowFromPoint(new Point(left + width / 2, top + height / 2));
+        var hit = WindowFromPoint(new NativePoint { X = left + width / 2, Y = top + height / 2 });
         if (GetAncestor(hit, GaRoot) == taskbar &&
             (GetWindowLongPtr(taskbar, GwlExStyle).ToInt64() & WsExTopmost) != 0)
         {
@@ -88,7 +87,7 @@ public static class TaskbarWindowInterop
     private static extern bool GetWindowRect(IntPtr window, out NativeRect rectangle);
 
     [DllImport("user32.dll")]
-    private static extern IntPtr WindowFromPoint(Point point);
+    private static extern IntPtr WindowFromPoint(NativePoint point);
 
     [DllImport("user32.dll")]
     private static extern IntPtr GetAncestor(IntPtr window, uint flags);
@@ -123,5 +122,12 @@ public static class TaskbarWindowInterop
         public int Top;
         public int Right;
         public int Bottom;
+    }
+
+    [StructLayout(LayoutKind.Sequential)]
+    private struct NativePoint
+    {
+        public int X;
+        public int Y;
     }
 }
