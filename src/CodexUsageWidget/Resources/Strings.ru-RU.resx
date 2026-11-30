@@ -122,10 +122,10 @@
   <data name="Settings_Layout_Title" xml:space="preserve"><value>Вид виджета</value></data>
   <data name="Settings_Layout_Description" xml:space="preserve"><value>Выберите, сколько данных показывать на рабочем столе.</value></data>
   <data name="Settings_Layout_Compact" xml:space="preserve"><value>Компактный</value></data>
-  <data name="Settings_Layout_CompactDescription" xml:space="preserve"><value>Основные данные о лимитах</value></data>
+  <data name="Settings_Layout_CompactDescription" xml:space="preserve"><value>Краткая сводка</value></data>
   <data name="Settings_Layout_CompactAutomation" xml:space="preserve"><value>Использовать компактный вид</value></data>
   <data name="Settings_Layout_Detailed" xml:space="preserve"><value>Подробный</value></data>
-  <data name="Settings_Layout_DetailedDescription" xml:space="preserve"><value>Лимиты, кредиты и статистика</value></data>
+  <data name="Settings_Layout_DetailedDescription" xml:space="preserve"><value>Полная сводка</value></data>
   <data name="Settings_Layout_DetailedAutomation" xml:space="preserve"><value>Использовать подробный вид</value></data>
   <data name="Settings_SectionUsage" xml:space="preserve"><value>ЛИМИТЫ</value></data>
   <data name="Settings_DisplayedLimit_Title" xml:space="preserve"><value>Отображаемый лимит</value></data>
