@@ -32,7 +32,7 @@
   <data name="Status_LocalRetry" xml:space="preserve"><value>Локально · нажмите «Обновить»</value></data>
   <data name="Status_Syncing" xml:space="preserve"><value>Синхронизация…</value></data>
   <data name="Status_LivePlan" xml:space="preserve"><value>На связи · {0}</value></data>
-  <data name="Status_HeadlineRemaining" xml:space="preserve"><value>Остаток · {0}</value></data>
+  <data name="Status_HeadlineRemaining" xml:space="preserve"><value>{0} · осталось</value></data>
   <data name="Status_LocalUpdated" xml:space="preserve"><value>Локально · обновлено в {0}</value></data>
   <data name="Status_NoLimits" xml:space="preserve"><value>Codex не вернул лимиты подписки. Выполните codex login.</value></data>
   <data name="Error_CliNotFound" xml:space="preserve"><value>Команда Codex CLI не найдена в PATH.</value></data>
@@ -80,7 +80,7 @@
   <data name="Usage_SectionOverview" xml:space="preserve"><value>ОБЗОР</value></data>
   <data name="Usage_SectionCreditsLimits" xml:space="preserve"><value>КРЕДИТЫ И ЛИМИТЫ</value></data>
   <data name="Usage_SectionTokenActivity" xml:space="preserve"><value>СТАТИСТИКА ТОКЕНОВ</value></data>
-  <data name="Usage_NotQuotaConsumption" xml:space="preserve"><value>Справочная статистика</value></data>
+  <data name="Usage_NotQuotaConsumption" xml:space="preserve"><value>Не расходует лимит</value></data>
   <data name="Usage_SectionModelLimits" xml:space="preserve"><value>ЛИМИТЫ ПО МОДЕЛЯМ</value></data>
   <data name="Token_Lifetime" xml:space="preserve"><value>Всего токенов</value></data>
   <data name="Token_PeakDaily" xml:space="preserve"><value>Рекорд за день</value></data>
@@ -144,10 +144,10 @@
   <data name="Settings_Language_System" xml:space="preserve"><value>Как в Windows</value></data>
   <data name="Settings_Language_SystemDescription" xml:space="preserve"><value>Язык Windows, если доступен. Иначе английский.</value></data>
   <data name="Settings_Language_SystemAutomation" xml:space="preserve"><value>Использовать язык Windows</value></data>
-  <data name="Settings_Language_English" xml:space="preserve"><value>Английский</value></data>
+  <data name="Settings_Language_English" xml:space="preserve"><value>English</value></data>
   <data name="Settings_Language_EnglishDescription" xml:space="preserve"><value>Всегда использовать английский</value></data>
   <data name="Settings_Language_EnglishAutomation" xml:space="preserve"><value>Использовать английский язык</value></data>
-  <data name="Settings_Language_Chinese" xml:space="preserve"><value>Китайский (упрощённый)</value></data>
+  <data name="Settings_Language_Chinese" xml:space="preserve"><value>简体中文</value></data>
   <data name="Settings_Language_ChineseDescription" xml:space="preserve"><value>Всегда использовать упрощённый китайский</value></data>
   <data name="Settings_Language_ChineseAutomation" xml:space="preserve"><value>Использовать упрощённый китайский язык</value></data>
   <data name="Settings_Language_Russian" xml:space="preserve"><value>Русский</value></data>
@@ -202,7 +202,7 @@
   <data name="Activity_ReviewInstallHeading" xml:space="preserve"><value>Проверка перед установкой</value></data>
   <data name="Activity_ReviewRemoveHeading" xml:space="preserve"><value>Проверка перед удалением</value></data>
   <data name="Activity_ReviewInstallDescription" xml:space="preserve"><value>Виджет запишет в ~/.codex/hooks.json содержимое, показанное ниже. Существующие обработчики и дополнительные поля сохранятся.</value></data>
-  <data name="Activity_ReviewRemoveDescription" xml:space="preserve"><value>Виджет удалит только обработчики, которые совпадают с его определениями. Остальные обработчики сохранятся.</value></data>
+  <data name="Activity_ReviewRemoveDescription" xml:space="preserve"><value>Виджет удалит только обработчики, которые точно указывают на его исполняемый файл. Остальные обработчики сохранятся.</value></data>
   <data name="Activity_InstallHooks" xml:space="preserve"><value>Установить обработчики</value></data>
   <data name="Activity_CommandAlreadyInstalled" xml:space="preserve"><value>Обработчики активности уже установлены.</value></data>
   <data name="Activity_CommandNoMatching" xml:space="preserve"><value>Подходящие обработчики не найдены.</value></data>

@@ -1,6 +1,6 @@
 # Codex Usage Widget
 
-[English](README.md) | 简体中文
+[English](README.md) | 简体中文 | [Русский](README.ru-RU.md)
 
 无需打开浏览器，即可查看账户可用的 Codex 用量限制，包括 5 小时和每周周期。
 Codex Usage Widget 是一款在 Windows 本地运行的小组件，通过官方 Codex CLI app server
